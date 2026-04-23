@@ -14,6 +14,7 @@ export interface Band {
   description: string;
   region: 'Scandinavia' | 'USA' | 'Eastern Europe' | 'South America' | 'Asia' | 'Other';
   mood: 'Brutal' | 'Atmospheric' | 'Technical' | 'Occult';
+  spotifyUrl?: string;
 }
 
 export interface Story {

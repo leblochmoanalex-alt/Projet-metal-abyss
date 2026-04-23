@@ -5,12 +5,11 @@ import { useState } from 'react';
 interface SupportModalProps {
   isOpen: boolean;
   onClose: () => void;
-  type: 'subscription' | 'donation';
-  tier?: string;
+  type: 'donation';
   amount?: string;
 }
 
-export default function SupportModal({ isOpen, onClose, type, tier, amount }: SupportModalProps) {
+export default function SupportModal({ isOpen, onClose, type, amount }: SupportModalProps) {
   const [step, setStep] = useState<'form' | 'processing' | 'success'>('form');
 
   const handleAction = () => {
@@ -51,10 +50,10 @@ export default function SupportModal({ isOpen, onClose, type, tier, amount }: Su
               <div className="text-center mb-8">
                 <Skull className="w-12 h-12 text-blood mx-auto mb-4" />
                 <h2 className="text-3xl font-metal text-blood">
-                  {type === 'subscription' ? 'Rejoindre l\'Abîme' : 'Soutenir la Scène'}
+                  Soutenir la Scène
                 </h2>
                 <p className="text-steel font-mono text-xs uppercase tracking-widest mt-2">
-                  {tier ? `Offre : ${tier}` : amount ? `Don : ${amount}` : 'Soutien Underground'}
+                  {amount ? `Offrande : ${amount}` : 'Soutien Underground'}
                 </p>
               </div>
 

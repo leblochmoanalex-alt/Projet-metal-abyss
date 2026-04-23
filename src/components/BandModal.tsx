@@ -71,11 +71,21 @@ export default function BandModal({ band, onClose }: BandModalProps) {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <button className="flex-1 py-4 bg-blood text-white font-metal text-2xl hover:bg-red-700 transition-all flex items-center justify-center gap-3">
-                <Play className="w-6 h-6 fill-current" /> Écouter maintenant
-              </button>
-              <button className="flex-1 py-4 border border-steel/50 text-dirty-white font-metal text-2xl hover:bg-dirty-white hover:text-black transition-all">
-                Explorer la scène
+              {band.spotifyUrl && (
+                <a 
+                  href={band.spotifyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 py-4 bg-blood text-white font-metal text-2xl hover:bg-red-700 transition-all flex items-center justify-center gap-3"
+                >
+                  <Play className="w-6 h-6 fill-current" /> Écouter maintenant
+                </a>
+              )}
+              <button 
+                onClick={onClose}
+                className="flex-1 py-4 border border-steel/50 text-dirty-white font-metal text-2xl hover:bg-dirty-white hover:text-black transition-all"
+              >
+                Fermer
               </button>
             </div>
           </motion.div>

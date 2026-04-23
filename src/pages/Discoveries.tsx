@@ -114,19 +114,30 @@ export default function Discoveries({ onPageChange }: DiscoveriesProps) {
                     <MapPin className="w-3 h-3" /> {band.country}
                   </div>
                 </div>
-                <h3 className="text-2xl mb-1 group-hover:text-blood transition-colors">{band.name}</h3>
+                <GlitchText 
+                  text={band.name} 
+                  as="h3" 
+                  className="text-2xl mb-1 group-hover:text-blood transition-colors" 
+                />
                 <p className="text-xs text-steel mb-4 font-mono uppercase tracking-widest">{band.genre}</p>
                 <p className="text-sm text-dirty-white/60 mb-6 line-clamp-2 flex-grow">{band.description}</p>
                 <div className="flex gap-2">
                   <button 
                     onClick={() => setSelectedBand(band)}
-                    className="flex-1 flex items-center justify-center gap-2 py-2 bg-zinc-800 hover:bg-blood transition-all text-xs font-mono uppercase tracking-widest"
+                    className="flex-1 flex items-center justify-center gap-2 py-2 bg-zinc-800 hover:bg-blood transition-all text-[10px] font-mono uppercase tracking-widest text-dirty-white"
                   >
-                    <Info className="w-4 h-4" /> Détails
+                    Voir fiche
                   </button>
-                  <button className="w-10 h-10 flex items-center justify-center bg-blood hover:bg-red-700 transition-all">
-                    <Play className="w-4 h-4 fill-current" />
-                  </button>
+                  {band.spotifyUrl && (
+                    <a 
+                      href={band.spotifyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 flex items-center justify-center gap-2 py-2 bg-blood hover:bg-red-700 transition-all text-[10px] font-mono uppercase tracking-widest text-white"
+                    >
+                      Écouter
+                    </a>
+                  )}
                 </div>
               </motion.div>
             ))}

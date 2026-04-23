@@ -2,64 +2,514 @@ import { Band, Story, Podcast, Expert } from './types';
 
 export const BANDS: Band[] = [
   // Scandinavia
-  { id: '1', name: 'LIK', genre: 'Death Metal', country: 'Sweden', region: 'Scandinavia', mood: 'Brutal', description: 'Old school Swedish death metal in the vein of Dismember and Entombed.' },
-  { id: '2', name: 'Blood Red Throne', genre: 'Death Metal', country: 'Norway', region: 'Scandinavia', mood: 'Brutal', description: 'Aggressive and groovy death metal from the Norwegian masters.' },
-  { id: '3', name: 'Baest', genre: 'Death Metal', country: 'Denmark', region: 'Scandinavia', mood: 'Brutal', description: 'Danish powerhouse delivering crushing riffs and powerful vocals.' },
-  { id: '4', name: 'Vredehammer', genre: 'Blackened Death Metal', country: 'Norway', region: 'Scandinavia', mood: 'Technical', description: 'A blend of black and death metal with high technicality.' },
-  { id: '5', name: 'Ravaged By The Yeti', genre: 'Death Metal', country: 'Norway', region: 'Scandinavia', mood: 'Brutal', description: 'Underground Norwegian death metal with a raw, primal sound.' },
-  { id: '6', name: 'Entombed', genre: 'Death \'n\' Roll', country: 'Sweden', region: 'Scandinavia', mood: 'Brutal', description: 'Pioneers of the Swedish death metal sound.' },
-  { id: '7', name: 'Dismember', genre: 'Death Metal', country: 'Sweden', region: 'Scandinavia', mood: 'Brutal', description: 'Legendary Swedish death metal known for the "buzzsaw" guitar tone.' },
-  { id: '8', name: 'At The Gates', genre: 'Melodic Death Metal', country: 'Sweden', region: 'Scandinavia', mood: 'Technical', description: 'Pioneers of the Gothenburg melodic death metal scene.' },
-  { id: '9', name: 'Opeth', genre: 'Progressive Death Metal', country: 'Sweden', region: 'Scandinavia', mood: 'Atmospheric', description: 'Masterful blend of death metal and progressive rock.' },
-  { id: '10', name: 'Darkthrone', genre: 'Black Metal', country: 'Norway', region: 'Scandinavia', mood: 'Occult', description: 'Iconic black metal band that transitioned from death metal.' },
+  { 
+    id: '1', 
+    name: 'LIK', 
+    genre: 'Death Metal', 
+    country: 'Suède', 
+    region: 'Scandinavia', 
+    mood: 'Brutal', 
+    description: 'Old school Swedish death metal dans la lignée de Dismember et Entombed',
+    spotifyUrl: 'https://open.spotify.com/track/4EIQKBSIHTLgPYpTFnApu3'
+  },
+  { 
+    id: '2', 
+    name: 'Blood Red Throne', 
+    genre: 'Death Metal', 
+    country: 'Norvège', 
+    region: 'Scandinavia', 
+    mood: 'Brutal', 
+    description: 'Death metal agressif et groovy porté par la scène norvégienne',
+    spotifyUrl: 'https://open.spotify.com/track/53BRKEaOuTC0tS2wLHgsUH'
+  },
+  { 
+    id: '3', 
+    name: 'Baest', 
+    genre: 'Death Metal', 
+    country: 'Danemark', 
+    region: 'Scandinavia', 
+    mood: 'Brutal', 
+    description: 'Groupe danois puissant avec riffs écrasants et énergie brute',
+    spotifyUrl: 'https://open.spotify.com/track/0SoQh8gZGy8tQBiVrrZoJw'
+  },
+  { 
+    id: '4', 
+    name: 'Vredehammer', 
+    genre: 'Blackened Death Metal', 
+    country: 'Norvège', 
+    region: 'Scandinavia', 
+    mood: 'Technical', 
+    description: 'Fusion entre black metal et death metal avec une grande technicité',
+    spotifyUrl: 'https://open.spotify.com/track/71AoZRgS9pXyaqh1AalM53'
+  },
+  { 
+    id: '5', 
+    name: 'Ravaged By The Yeti', 
+    genre: 'Death Metal', 
+    country: 'Norvège', 
+    region: 'Scandinavia', 
+    mood: 'Brutal', 
+    description: 'Death metal underground au son brut et primal',
+    spotifyUrl: 'https://open.spotify.com/track/71oYIugL8E6BLjtLaZX3JS'
+  },
+  { 
+    id: '6', 
+    name: 'Entombed', 
+    genre: 'Death \'n\' Roll', 
+    country: 'Suède', 
+    region: 'Scandinavia', 
+    mood: 'Brutal', 
+    description: 'Pionniers du death metal suédois avec un son culte',
+    spotifyUrl: 'https://open.spotify.com/track/5faD0zZ9fMa3J5ZN3lIWtp'
+  },
+  { 
+    id: '7', 
+    name: 'Dismember', 
+    genre: 'Death Metal', 
+    country: 'Suède', 
+    region: 'Scandinavia', 
+    mood: 'Brutal', 
+    description: 'Légende du death metal suédois avec son “buzzsaw tone”',
+    spotifyUrl: 'https://open.spotify.com/track/52EJuzU66QlmlpMD88dWEm'
+  },
+  { 
+    id: '8', 
+    name: 'At The Gates', 
+    genre: 'Melodic Death Metal', 
+    country: 'Suède', 
+    region: 'Scandinavia', 
+    mood: 'Technical', 
+    description: 'Groupe fondateur du death metal mélodique de Göteborg',
+    spotifyUrl: 'https://open.spotify.com/track/2Vy4z1ZUN7RvN7syWI2yef'
+  },
+  { 
+    id: '9', 
+    name: 'Opeth', 
+    genre: 'Progressive Death Metal', 
+    country: 'Suède', 
+    region: 'Scandinavia', 
+    mood: 'Atmospheric', 
+    description: 'Fusion entre death metal et rock progressif avec grande richesse musicale',
+    spotifyUrl: 'https://open.spotify.com/track/2wXSx9UxsNIYidGi5r0SZ4'
+  },
+  { 
+    id: '10', 
+    name: 'Darkthrone', 
+    genre: 'Black Metal', 
+    country: 'Norvège', 
+    region: 'Scandinavia', 
+    mood: 'Occult', 
+    description: 'Groupe culte du black metal avec une esthétique radicale',
+    spotifyUrl: 'https://open.spotify.com/track/2JIRtFAIUkd86PQD12Hm7r'
+  },
 
   // USA
-  { id: '11', name: '200 Stab Wounds', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Brutal', description: 'Modern death metal with a focus on heavy grooves and gore.' },
-  { id: '12', name: 'Frozen Soul', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Brutal', description: 'Cold, crushing death metal inspired by Bolt Thrower.' },
-  { id: '13', name: 'Undeath', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Brutal', description: 'Old school death metal revival with a focus on catchy riffs.' },
-  { id: '14', name: 'Sanguisugabogg', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Brutal', description: 'Caveman death metal with a heavy, disgusting sound.' },
-  { id: '15', name: 'Creeping Death', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Brutal', description: 'Texas death metal blending thrash and hardcore elements.' },
-  { id: '16', name: 'Cannibal Corpse', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Brutal', description: 'The most successful and iconic death metal band in history.' },
-  { id: '17', name: 'Morbid Angel', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Occult', description: 'Pioneers of technical and occult death metal.' },
-  { id: '18', name: 'Death', genre: 'Technical Death Metal', country: 'USA', region: 'USA', mood: 'Technical', description: 'The band that defined the genre, led by Chuck Schuldiner.' },
-  { id: '19', name: 'Immolation', genre: 'Death Metal', country: 'USA', region: 'USA', mood: 'Occult', description: 'New York death metal masters of dissonance and dark atmosphere.' },
-  { id: '20', name: 'Suffocation', genre: 'Brutal Death Metal', country: 'USA', region: 'USA', mood: 'Technical', description: 'Pioneers of the brutal and technical death metal sound.' },
+  { 
+    id: '11', 
+    name: '200 Stab Wounds', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Brutal', 
+    description: 'Death metal moderne basé sur des grooves lourds et une esthétique gore',
+    spotifyUrl: 'https://open.spotify.com/track/2COGKQeHi7BDFjoKXnpkMl'
+  },
+  { 
+    id: '12', 
+    name: 'Frozen Soul', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Brutal', 
+    description: 'Death metal glacé inspiré par Bolt Thrower',
+    spotifyUrl: 'https://open.spotify.com/track/3W33bS0m3MGZdx5gvUKRDw'
+  },
+  { 
+    id: '13', 
+    name: 'Undeath', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Brutal', 
+    description: 'Revival death metal old school avec riffs accrocheurs',
+    spotifyUrl: 'https://open.spotify.com/track/56L2qegbpORdtBsNnNcALd'
+  },
+  { 
+    id: '14', 
+    name: 'Sanguisugabogg', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Brutal', 
+    description: 'Death metal “caveman” lourd, sale et viscéral',
+    spotifyUrl: 'https://open.spotify.com/track/0L73XCSIpp7oxOQ4GxBOLY'
+  },
+  { 
+    id: '15', 
+    name: 'Creeping Death', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Brutal', 
+    description: 'Death metal texan mêlant thrash et hardcore',
+    spotifyUrl: 'https://open.spotify.com/track/3GeJhc6lM7I5afCGTmREpb'
+  },
+  { 
+    id: '16', 
+    name: 'Cannibal Corpse', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Occult', 
+    description: 'Grouique iconique et référence mondiale du death metal',
+    spotifyUrl: 'https://open.spotify.com/track/4pFC6tuWErxbO61oFFq3BQ'
+  },
+  { 
+    id: '17', 
+    name: 'Morbid Angel', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Technical', 
+    description: 'Pionniers du death metal technique et occulte',
+    spotifyUrl: 'https://open.spotify.com/track/5hmek3mrSYvfSElBsPNbxo'
+  },
+  { 
+    id: '18', 
+    name: 'Death', 
+    genre: 'Technical Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Technical', 
+    description: 'Groupe fondateur du death metal moderne',
+    spotifyUrl: 'https://open.spotify.com/track/69Yia3qCLw6N9U80WhLwLn'
+  },
+  { 
+    id: '19', 
+    name: 'Immolation', 
+    genre: 'Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Occult', 
+    description: 'Death metal sombre et dissonant',
+    spotifyUrl: 'https://open.spotify.com/track/5XgnmUfcgC0AsTtGcM2kRT'
+  },
+  { 
+    id: '20', 
+    name: 'Suffocation', 
+    genre: 'Brutal Death Metal', 
+    country: 'USA', 
+    region: 'USA', 
+    mood: 'Technical', 
+    description: 'Pionniers du brutal death metal technique',
+    spotifyUrl: 'https://open.spotify.com/track/7qvTHdpc9qu4TMPur5vs9w'
+  },
 
   // Eastern Europe
-  { id: '21', name: 'Hate', genre: 'Blackened Death Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Occult', description: 'Polish masters of dark, ritualistic blackened death metal.' },
-  { id: '22', name: 'Batushka', genre: 'Black Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Occult', description: 'Atmospheric black metal with Orthodox liturgical themes.' },
-  { id: '23', name: 'Behemoth', genre: 'Blackened Death Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Occult', description: 'Global icons of extreme metal, blending black and death metal.' },
-  { id: '24', name: '1914', genre: 'Blackened Death Metal', country: 'Ukraine', region: 'Eastern Europe', mood: 'Atmospheric', description: 'WWI themed blackened death/doom metal.' },
-  { id: '25', name: 'Hostia', genre: 'Grindcore/Death Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Brutal', description: 'Aggressive blend of grindcore and death metal.' },
-  { id: '26', name: 'Vader', genre: 'Death Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Brutal', description: 'Legendary Polish death metal with thrash influences.' },
-  { id: '27', name: 'Decapitated', genre: 'Technical Death Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Technical', description: 'Masters of technical precision and modern death metal.' },
-  { id: '28', name: 'Mgła', genre: 'Black Metal', country: 'Poland', region: 'Eastern Europe', mood: 'Occult', description: 'Nihilistic black metal with exceptional songwriting.' },
-  { id: '29', name: 'Drudkh', genre: 'Atmospheric Black Metal', country: 'Ukraine', region: 'Eastern Europe', mood: 'Atmospheric', description: 'Poetic and atmospheric black metal inspired by nature and history.' },
-  { id: '30', name: 'Katalepsy', genre: 'Brutal Death Metal', country: 'Russia', region: 'Eastern Europe', mood: 'Brutal', description: 'Crushing brutal death metal from Russia.' },
+  { 
+    id: '21', 
+    name: 'Hate', 
+    genre: 'Blackened Death Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Occult', 
+    description: 'Blackened death metal rituel et sombre',
+    spotifyUrl: 'https://open.spotify.com/track/0XleC4QUdIdgF0tRRPlz7y'
+  },
+  { 
+    id: '22', 
+    name: 'Batushka', 
+    genre: 'Black Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Occult', 
+    description: 'Black metal atmosphérique inspiré des liturgies orthodoxes',
+    spotifyUrl: 'https://open.spotify.com/track/34FWlbZHTtjslQ9u07ghTY'
+  },
+  { 
+    id: '23', 
+    name: 'Behemoth', 
+    genre: 'Blackened Death Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Atmospheric', 
+    description: 'Groupe iconique fusionnant black et death metal',
+    spotifyUrl: 'https://open.spotify.com/track/3jmkqJcTvtyuAk0YHTMkc7'
+  },
+  { 
+    id: '24', 
+    name: '1914', 
+    genre: 'Blackened Death Metal', 
+    country: 'Ukraine', 
+    region: 'Eastern Europe', 
+    mood: 'Brutal', 
+    description: 'Blackened death/doom inspiré de la Première Guerre mondiale',
+    spotifyUrl: 'https://open.spotify.com/track/3yYfPXQ5hRYVV7lgOFlPWr'
+  },
+  { 
+    id: '25', 
+    name: 'Hostia', 
+    genre: 'Grindcore / Death Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Brutal', 
+    description: 'Fusion grindcore et death metal ultra agressif',
+    spotifyUrl: 'https://open.spotify.com/track/2fdvpXVKLcDkvR8VpTHBjG'
+  },
+  { 
+    id: '26', 
+    name: 'Vader', 
+    genre: 'Death Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Technical', 
+    description: 'Légende du death metal polonais avec influences thrash',
+    spotifyUrl: 'https://open.spotify.com/track/4nwkxiAVNFMlF360A80vqQ'
+  },
+  { 
+    id: '27', 
+    name: 'Decapitated', 
+    genre: 'Technical Death Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Technical', 
+    description: 'Référence mondiale du death metal technique moderne',
+    spotifyUrl: 'https://open.spotify.com/track/4lNznSUjByH5zWpPZFFeff'
+  },
+  { 
+    id: '28', 
+    name: 'Mgła', 
+    genre: 'Black Metal', 
+    country: 'Pologne', 
+    region: 'Eastern Europe', 
+    mood: 'Occult', 
+    description: 'Black metal nihiliste et atmosphérique',
+    spotifyUrl: 'https://open.spotify.com/track/2Qt1jacZPSCRjGAXuoUgTt'
+  },
+  { 
+    id: '29', 
+    name: 'Drudkh', 
+    genre: 'Atmospheric Black Metal', 
+    country: 'Ukraine', 
+    region: 'Eastern Europe', 
+    mood: 'Atmospheric', 
+    description: 'Black metal poétique inspiré de la nature et de l’histoire',
+    spotifyUrl: 'https://open.spotify.com/track/4J49wC4YKFjwpCni2HVknh'
+  },
+  { 
+    id: '30', 
+    name: 'Katalepsy', 
+    genre: 'Brutal Death Metal', 
+    country: 'Russie', 
+    region: 'Eastern Europe', 
+    mood: 'Brutal', 
+    description: 'Death metal russe massif et écrasant',
+    spotifyUrl: 'https://open.spotify.com/track/0bEKzapk0wTfn4ua7kWImF'
+  },
 
   // South America
-  { id: '31', name: 'Claustrofobia', genre: 'Death/Thrash Metal', country: 'Brazil', region: 'South America', mood: 'Brutal', description: 'High-energy Brazilian metal blending death and thrash.' },
-  { id: '32', name: 'Krisiun', genre: 'Death Metal', country: 'Brazil', region: 'South America', mood: 'Technical', description: 'Unstoppable Brazilian trio known for their speed and precision.' },
-  { id: '33', name: 'NervoChaos', genre: 'Death Metal', country: 'Brazil', region: 'South America', mood: 'Brutal', description: 'Raw and aggressive death metal from the Brazilian underground.' },
-  { id: '34', name: 'Mortem', genre: 'Death Metal', country: 'Peru', region: 'South America', mood: 'Occult', description: 'Legendary Peruvian death metal with a dark, occult vibe.' },
-  { id: '35', name: 'The Chasm', genre: 'Death Metal', country: 'Mexico', region: 'South America', mood: 'Atmospheric', description: 'Unique and complex death metal with a focus on atmosphere.' },
-  { id: '36', name: 'Sepultura', genre: 'Thrash/Death Metal', country: 'Brazil', region: 'South America', mood: 'Brutal', description: 'The most influential Brazilian metal band, pioneers of thrash/death.' },
-  { id: '37', name: 'Sarcófago', genre: 'Black/Death Metal', country: 'Brazil', region: 'South America', mood: 'Occult', description: 'Pioneers of extreme metal, influencing black and death metal worldwide.' },
-  { id: '38', name: 'Rebaelliun', genre: 'Death Metal', country: 'Brazil', region: 'South America', mood: 'Brutal', description: 'Fast and aggressive death metal in the vein of Krisiun.' },
-  { id: '39', name: 'Pentagram Chile', genre: 'Death/Thrash Metal', country: 'Chile', region: 'South America', mood: 'Brutal', description: 'Cult Chilean band that influenced the early death metal scene.' },
-  { id: '40', name: 'Thy Antichrist', genre: 'Black Metal', country: 'Colombia', region: 'South America', mood: 'Occult', description: 'Atmospheric and theatrical black metal from Colombia.' },
+  { 
+    id: '31', 
+    name: 'Claustrofobia', 
+    genre: 'Death / Thrash Metal', 
+    country: 'Brésil', 
+    region: 'South America', 
+    mood: 'Technical', 
+    description: 'Metal brésilien énergique mêlant thrash et death',
+    spotifyUrl: 'https://open.spotify.com/track/5E7WbdbTLdPL0Axg7h6AYa'
+  },
+  { 
+    id: '32', 
+    name: 'Krisiun', 
+    genre: 'Death Metal', 
+    country: 'Brésil', 
+    region: 'South America', 
+    mood: 'Brutal', 
+    description: 'Trio brésilien ultra rapide et technique',
+    spotifyUrl: 'https://open.spotify.com/track/7weCxvlfuw44C3ntdb3qGp'
+  },
+  { 
+    id: '33', 
+    name: 'NervoChaos', 
+    genre: 'Death Metal', 
+    country: 'Brésil', 
+    region: 'South America', 
+    mood: 'Brutal', 
+    description: 'Death metal brut et agressif de l’underground brésilien',
+    spotifyUrl: 'https://open.spotify.com/track/2qrjRo9ohn6mUCjIvjjxmI'
+  },
+  { 
+    id: '34', 
+    name: 'Mortem', 
+    genre: 'Death Metal', 
+    country: 'Pérou', 
+    region: 'South America', 
+    mood: 'Occult', 
+    description: 'Death metal ancien à atmosphère sombre et occulte',
+    spotifyUrl: 'https://open.spotify.com/track/2ESMrl2VvoTG86Jq86eIVq'
+  },
+  { 
+    id: '35', 
+    name: 'The Chasm', 
+    genre: 'Death Metal', 
+    country: 'Mexique', 
+    region: 'South America', 
+    mood: 'Atmospheric', 
+    description: 'Death metal complexe et atmosphérique',
+    spotifyUrl: 'https://open.spotify.com/track/7l6PT9r4Ed9VwgLWaLGKDj'
+  },
+  { 
+    id: '36', 
+    name: 'Sepultura', 
+    genre: 'Thrash / Death Metal', 
+    country: 'Brésil', 
+    region: 'South America', 
+    mood: 'Occult', 
+    description: 'Groupe le plus influent du metal brésilien',
+    spotifyUrl: 'https://open.spotify.com/track/2OoS1aZFAFscH1cUiKlazH'
+  },
+  { 
+    id: '37', 
+    name: 'Sarcófago', 
+    genre: 'Black / Death Metal', 
+    country: 'Brésil', 
+    region: 'South America', 
+    mood: 'Brutal', 
+    description: 'Pionniers du metal extrême mondial',
+    spotifyUrl: 'https://open.spotify.com/track/527SR1b4bqUhBpdcZjU9kQ'
+  },
+  { 
+    id: '38', 
+    name: 'Rebaelliun', 
+    genre: 'Death Metal', 
+    country: 'Brésil', 
+    region: 'South America', 
+    mood: 'Brutal', 
+    description: 'Death metal rapide et destructeur',
+    spotifyUrl: 'https://open.spotify.com/track/131r0bfORXI4zlBdce8NIY'
+  },
+  { 
+    id: '39', 
+    name: 'Pentagram Chile', 
+    genre: 'Death / Thrash Metal', 
+    country: 'Chili', 
+    region: 'South America', 
+    mood: 'Occult', 
+    description: 'Groupe culte ayant influencé le death metal early',
+    spotifyUrl: 'https://open.spotify.com/track/1AFQYjEEXmFGeedmz5LEg4'
+  },
+  { 
+    id: '40', 
+    name: 'Thy Antichrist', 
+    genre: 'Black Metal', 
+    country: 'Colombie', 
+    region: 'South America', 
+    mood: 'Atmospheric', 
+    description: 'Black metal théâtral et atmosphérique',
+    spotifyUrl: 'https://open.spotify.com/track/6qnB8OmHghuX5Zp1kyd5bF'
+  },
 
   // Asia
-  { id: '41', name: 'Rudra', genre: 'Vedic Metal', country: 'Singapore', region: 'Asia', mood: 'Technical', description: 'Unique blend of death metal and Indian classical music.' },
-  { id: '42', name: 'Demonic Resurrection', genre: 'Death Metal', country: 'India', region: 'Asia', mood: 'Technical', description: 'Pioneers of the Indian extreme metal scene.' },
-  { id: '43', name: 'Gutslit', genre: 'Brutal Death Metal', country: 'India', region: 'Asia', mood: 'Brutal', description: 'Intense brutal death metal with grindcore influences.' },
-  { id: '44', name: 'Bloody Tyrant', genre: 'Melodic Blackened Death Metal', country: 'Taiwan', region: 'Asia', mood: 'Atmospheric', description: 'Taiwanese metal blending folk elements with extreme metal.' },
-  { id: '45', name: 'Ripped to Shreds', genre: 'Death Metal', country: 'USA/Taiwan', region: 'Asia', mood: 'Brutal', description: 'Old school death metal with themes from Chinese history.' },
-  { id: '46', name: 'Coffins', genre: 'Death/Doom Metal', country: 'Japan', region: 'Asia', mood: 'Brutal', description: 'Japanese masters of filthy, slow-motion death metal.' },
-  { id: '47', name: 'Defiled', genre: 'Death Metal', country: 'Japan', region: 'Asia', mood: 'Technical', description: 'Technical and chaotic death metal from Japan.' },
-  { id: '48', name: 'Chthonic', genre: 'Melodic Death Metal', country: 'Taiwan', region: 'Asia', mood: 'Atmospheric', description: 'Taiwanese icons blending metal with traditional instruments.' },
-  { id: '49', name: 'Wormrot', genre: 'Grindcore', country: 'Singapore', region: 'Asia', mood: 'Brutal', description: 'World-class grindcore from Singapore.' },
-  { id: '50', name: 'Impiety', genre: 'Black/Death Metal', country: 'Singapore', region: 'Asia', mood: 'Occult', description: 'Legendary Singaporean band playing aggressive black/death metal.' },
+  { 
+    id: '41', 
+    name: 'Rudra', 
+    genre: 'Vedic Metal', 
+    country: 'Inde', 
+    region: 'Asia', 
+    mood: 'Technical', 
+    description: 'Fusion unique entre death metal et musique classique indienne',
+    spotifyUrl: 'https://open.spotify.com/track/0dZVZbOi4sZQM2xNdag0oD'
+  },
+  { 
+    id: '42', 
+    name: 'Demonic Resurrection', 
+    genre: 'Death Metal', 
+    country: 'Inde', 
+    region: 'Asia', 
+    mood: 'Brutal', 
+    description: 'Pionniers du metal extrême indien',
+    spotifyUrl: 'https://open.spotify.com/track/3DnMt0hUFXLx1qajcghEsh'
+  },
+  { 
+    id: '43', 
+    name: 'Gutslit', 
+    genre: 'Brutal Death Metal', 
+    country: 'Inde', 
+    region: 'Asia', 
+    mood: 'Brutal', 
+    description: 'Death metal extrême avec influences grindcore',
+    spotifyUrl: 'https://open.spotify.com/track/3J5IKNupwWRlFoPMPDAgju'
+  },
+  { 
+    id: '44', 
+    name: 'Bloody Tyrant', 
+    genre: 'Melodic Blackened Death Metal', 
+    country: 'Taïwan', 
+    region: 'Asia', 
+    mood: 'Atmospheric', 
+    description: 'Fusion de metal extrême et éléments folk asiatiques',
+    spotifyUrl: 'https://open.spotify.com/track/7G9kHeeBykJ9sdhQVQJTUK'
+  },
+  { 
+    id: '45', 
+    name: 'Ripped To Shreds', 
+    genre: 'Death Metal', 
+    country: 'Taïwan / USA', 
+    region: 'Asia', 
+    mood: 'Brutal', 
+    description: 'Death metal old school inspiré de l’histoire chinoise',
+    spotifyUrl: 'https://open.spotify.com/track/7G9kHeeBykJ9sdhQVQJTUK'
+  },
+  { 
+    id: '46', 
+    name: 'Coffins', 
+    genre: 'Death / Doom Metal', 
+    country: 'Japon', 
+    region: 'Asia', 
+    mood: 'Technical', 
+    description: 'Death doom lent, lourd et extrêmement sombre',
+    spotifyUrl: 'https://open.spotify.com/track/4HXg7qnq4h2erJLHlY97WN'
+  },
+  { 
+    id: '47', 
+    name: 'Defiled', 
+    genre: 'Death Metal', 
+    country: 'Japon', 
+    region: 'Asia', 
+    mood: 'Technical', 
+    description: 'Death metal japonais chaotique et technique',
+    spotifyUrl: 'https://open.spotify.com/track/2heeJxBbUoSWQI9deO354m'
+  },
+  { 
+    id: '48', 
+    name: 'Chthonic', 
+    genre: 'Melodic Death Metal', 
+    country: 'Taïwan', 
+    region: 'Asia', 
+    mood: 'Atmospheric', 
+    description: 'Groupe iconique mêlant metal et instruments traditionnels',
+    spotifyUrl: 'https://open.spotify.com/track/5dnfPjgHJzSwlDNhvv6cIJ'
+  },
+  { 
+    id: '49', 
+    name: 'Wormrot', 
+    genre: 'Grindcore', 
+    country: 'Singapour', 
+    region: 'Asia', 
+    mood: 'Brutal', 
+    description: 'Référence mondiale du grindcore moderne',
+    spotifyUrl: 'https://open.spotify.com/track/1JHI0rwH8w5zPFO49R4yaM'
+  },
+  { 
+    id: '50', 
+    name: 'Impiety', 
+    genre: 'Black / Death Metal', 
+    country: 'Singapour', 
+    region: 'Asia', 
+    mood: 'Occult', 
+    description: 'Blackened death metal agressif et primitif',
+    spotifyUrl: 'https://open.spotify.com/track/4njsRNjmsEYUo0jtOjdcDk'
+  },
 ];
 
 export const STORIES: Story[] = [
