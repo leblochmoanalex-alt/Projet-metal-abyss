@@ -30,7 +30,7 @@ export default function App() {
       case 'home':
         return <Home onPageChange={setCurrentPage} />;
       case 'stories':
-        return <Stories />;
+        return <Stories onPageChange={setCurrentPage} />;
       case 'inspirations':
         return <Inspirations />;
       case 'suggestions':

@@ -3,9 +3,13 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Clock, History, Skull, ArrowRight, X } from 'lucide-react';
 import { STORIES } from '../constants';
 import GlitchText from '../components/GlitchText';
-import { Story } from '../types';
+import { Story, Page } from '../types';
 
-export default function Stories() {
+interface StoriesProps {
+  onPageChange: (page: Page) => void;
+}
+
+export default function Stories({ onPageChange }: StoriesProps) {
   const [selectedStory, setSelectedStory] = useState<Story | null>(null);
 
   return (
@@ -139,7 +143,10 @@ export default function Stories() {
           <p className="text-steel max-w-xl mx-auto mb-8">
             Chaque jour, de nouveaux groupes repoussent les limites. Explorez les scènes actuelles pour voir comment l'héritage perdure.
           </p>
-          <button className="px-10 py-4 bg-blood text-white font-metal text-2xl hover:bg-red-700 transition-all">
+          <button 
+            onClick={() => onPageChange('discoveries')}
+            className="px-10 py-4 bg-blood text-white font-metal text-2xl hover:bg-red-700 transition-all font-metal"
+          >
             Voir les scènes actuelles
           </button>
         </section>

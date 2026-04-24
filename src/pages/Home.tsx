@@ -115,30 +115,34 @@ export default function Home({ onPageChange }: HomeProps) {
         </div>
       </section>
 
-      {/* Premium Section */}
-      <section className="py-24 px-6 bg-zinc-950 border-y border-blood/20">
-        <div className="max-w-4xl mx-auto text-center">
+      {/* Donation Section */}
+      <section className="py-24 px-6 bg-zinc-950 border-y border-blood/20 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20" />
+        <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-block px-4 py-1 bg-blood text-white text-xs font-mono uppercase tracking-[0.3em] mb-8">
-            Accès Privilégié
+            Engagement Underground
           </div>
-          <h2 className="text-4xl md:text-7xl mb-8">METAL ABYSS PREMIUM</h2>
-          <p className="text-xl text-steel mb-12">
-            Rejoins l'élite de l'underground. Débloque des fonctionnalités exclusives pour une immersion totale.
+          <h2 className="text-4xl md:text-7xl mb-8 font-metal text-blood">SOUTENIR LA SCÈNE</h2>
+          <p className="text-xl text-steel mb-12 font-sans italic">
+            "Le metal vit grâce à ceux qui le soutiennent. Ici, tu ne consommes pas. Tu participes."
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {[
-              { title: 'Recommandations', desc: 'Algorithmes avancés basés sur ton ADN.' },
-              { id: 'early', title: 'Accès Anticipé', desc: 'Découvre les groupes avant tout le monde.' },
-              { title: 'Podcasts Exclusifs', desc: 'Analyses poussées et interviews secrètes.' },
-            ].map((feature, i) => (
-              <div key={i} className="p-6 border border-steel/20 bg-black/50">
-                <h4 className="text-blood font-metal text-xl mb-2">{feature.title}</h4>
-                <p className="text-xs text-steel">{feature.desc}</p>
+              { title: 'Artistes Émergents', desc: 'Tes dons financent la mise en avant de nouveaux talents.' },
+              { title: 'Indépendance Totale', desc: 'Sans pub, sans algorithmes commerciaux, juste la passion.' },
+              { title: 'Contenu Exclusif', desc: 'Aide-nous à produire des analyses et podcasts de qualité.' },
+            ].map((item, i) => (
+              <div key={i} className="p-8 metal-border bg-black/80 backdrop-blur-sm group hover:border-blood transition-colors">
+                <h4 className="text-dirty-white font-metal text-2xl mb-3 group-hover:text-blood transition-colors">{item.title}</h4>
+                <p className="text-xs text-steel font-mono uppercase tracking-widest">{item.desc}</p>
               </div>
             ))}
           </div>
-          <button className="px-12 py-4 bg-white text-black font-metal text-2xl hover:bg-blood hover:text-white transition-all transform hover:scale-105">
-            S'abonner aux Abîmes
+          <button 
+            onClick={() => onPageChange('support')}
+            className="px-16 py-6 border-2 border-blood text-blood font-metal text-3xl hover:bg-blood hover:text-white transition-all transform hover:scale-110 shadow-[0_0_30px_rgba(139,0,0,0.3)]"
+          >
+            Faire une Offrande
           </button>
         </div>
       </section>

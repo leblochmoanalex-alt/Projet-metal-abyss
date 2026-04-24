@@ -47,7 +47,10 @@ export default function Discoveries({ onPageChange }: DiscoveriesProps) {
                 ))}
               </div>
             </div>
-            <button className="md:ml-auto px-6 py-3 border border-blood text-blood hover:bg-blood hover:text-white transition-all font-metal text-xl">
+            <button 
+              onClick={() => onPageChange('soul')}
+              className="md:ml-auto px-6 py-3 border border-blood text-blood hover:bg-blood hover:text-white transition-all font-metal text-xl"
+            >
               Affiner mes goûts
             </button>
           </div>
